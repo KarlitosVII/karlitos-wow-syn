@@ -1,0 +1,16 @@
+{
+    "releases": [
+        {
+            "name":"Syndicator",
+            "version":"266",
+            "filename": "Syndicator-266.zip",
+            "nolib": false,
+            "metadata": [
+                {
+                    "flavor": "mainline",
+                    "interface": 120000
+                }
+            ]
+        }
+    ]
+}
